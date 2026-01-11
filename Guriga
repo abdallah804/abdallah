@@ -1,0 +1,14 @@
+{
+  "properties": [],
+  "tenants": [],
+  "payments": [],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin",
+      "createdAt": "2026-01-11"
+    }
+  ]
+}
